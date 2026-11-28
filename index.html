@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Word Counter</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <h1 class="app-title">Word Counter</h1>
+    <p class="app-subtitle">Paste or type below. Stats update as you write.</p>
+
+    <section class="stats-grid">
+      <div class="stat"><span id="words" class="stat-value">0</span><span class="stat-label">Words</span></div>
+      <div class="stat"><span id="chars" class="stat-value">0</span><span class="stat-label">Characters</span></div>
+      <div class="stat"><span id="charsNoSpaces" class="stat-value">0</span><span class="stat-label">No spaces</span></div>
+      <div class="stat"><span id="sentences" class="stat-value">0</span><span class="stat-label">Sentences</span></div>
+      <div class="stat"><span id="paragraphs" class="stat-value">0</span><span class="stat-label">Paragraphs</span></div>
+      <div class="stat"><span id="readingTime" class="stat-value">0 sec</span><span class="stat-label">Reading time</span></div>
+    </section>
+
+    <textarea id="textInput" class="text-input" placeholder="Start typing or paste your text here..." rows="10"></textarea>
+
+    <div class="actions">
+      <button id="clearBtn" class="btn btn-secondary" type="button">Clear</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
